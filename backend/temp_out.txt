@@ -1,0 +1,1 @@
+1065:       // Never trust building/wing/tower from JWT — those are NOT reliable for isolation
